@@ -1,0 +1,51 @@
+name: 导入并编译
+
+on:
+  push:
+    paths:
+      - 'Siri-Qwen-Bridge.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-and-build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 解压并提交到仓库根目录
+        run: |
+          set -e
+          rm -rf /tmp/import && mkdir -p /tmp/import
+          unzip -q Siri-Qwen-Bridge.zip -d /tmp/import
+          SRC=/tmp/import/Siri-Qwen-Bridge
+          test -f "$SRC/SiriQwenBridge.xcodeproj/project.pbxproj"
+          rm -rf "$SRC/.github"
+          cp -R "$SRC"/. ./
+          rm -f Siri-Qwen-Bridge.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "导入 Siri-Qwen-Bridge 第一阶段完整工程"
+          git push
+
+      - name: 免签名编译检查
+        run: |
+          set -o pipefail
+          xcodebuild -project SiriQwenBridge.xcodeproj \
+            -scheme Siri-Qwen-Bridge \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            build 2>&1 | tee xcodebuild.log
+
+      - name: 上传编译日志
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcodebuild-log
+          path: xcodebuild.log
+          if-no-files-found: ignore
