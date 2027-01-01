@@ -1,0 +1,44 @@
+/* English */
+
+"向千问提问" = "Ask Qwen";
+"通过 Siri-Qwen-Bridge 向 AI 提出问题。" = "Ask AI through Siri-Qwen-Bridge.";
+"问题" = "Question";
+"你想问什么？" = "What would you like to ask?";
+"请告诉我你想问的问题。" = "Please tell me your question.";
+"AI 问答" = "AI Q&A";
+
+"最近回答" = "Latest Answer";
+"还没有问答记录" = "No answers yet";
+"说「嘿 Siri，使用 Siri-Qwen-Bridge 提问」，然后说出你的问题。" = "Say \"Hey Siri, Ask Siri-Qwen-Bridge\", then speak your question.";
+"设置" = "Settings";
+"连接设置" = "Connection";
+
+"连接方式" = "Connection Mode";
+"推荐：自建代理（API Key 仅保存在服务器）" = "Recommended: Proxy (API Key stays on server)";
+"仅测试：临时 API Key（最长 1800 秒）" = "Testing only: Temporary API Key (max 1800 seconds)";
+"代理地址" = "Proxy URL";
+"例如 https://example.workers.dev/v1/chat/completions" = "e.g. https://example.workers.dev/v1/chat/completions";
+"代理访问令牌（可选）" = "Proxy Access Token (optional)";
+"临时 API Key" = "Temporary API Key";
+"仅用于真机临时测试，请勿使用长期有效的密钥。" = "For temporary device testing only. Never use a long-lived key here.";
+"模型" = "Model";
+"测试连接" = "Test Connection";
+"连接成功" = "Connected";
+"测试中…" = "Testing…";
+"你好，请用一句话回复。" = "Hello, reply in one sentence.";
+
+"尚未配置连接" = "Connection not configured";
+"请先在设置中配置代理地址或临时 API Key。" = "Configure a proxy URL or a temporary API Key in Settings first.";
+"网络错误，请检查连接后重试。" = "Network error. Check your connection and try again.";
+"请求超时，请稍后重试。" = "Request timed out. Please try again.";
+"身份验证失败，请检查代理令牌或临时 API Key。" = "Authentication failed. Check the proxy token or temporary API Key.";
+"模型不可用或额度不足，请检查百炼控制台。" = "Model unavailable or quota exhausted. Check the Model Studio console.";
+"请求过于频繁，请稍后再试。" = "Too many requests. Please try again later.";
+"服务器返回错误" = "Server error";
+"模型服务返回错误" = "Model service error";
+"AI 没有返回有效回答。" = "No valid answer returned.";
+"……完整回答请在应用中查看。" = "… Open the app to read the full answer.";
+"无法解析服务器响应。" = "Could not parse the server response.";
+"代理地址必须以 https:// 开头。" = "Proxy URL must start with https://";
+"取消" = "Cancel";
+"完成" = "Done";

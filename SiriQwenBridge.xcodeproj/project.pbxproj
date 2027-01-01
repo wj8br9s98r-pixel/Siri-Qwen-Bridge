@@ -1,0 +1,413 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		D306E6782E7F097F84E414BB /* SiriQwenBridgeApp in Sources */ = {isa = PBXBuildFile; fileRef = 4EF1568AF2D2B5B89173233D /* SiriQwenBridgeApp */; };
+		95C14281193E74D756A38DB0 /* AskAIIntent in Sources */ = {isa = PBXBuildFile; fileRef = 56FA2A6118FF2D2BC16C503C /* AskAIIntent */; };
+		A5EC0ED686B2A5D9D3E24CF1 /* SiriShortcuts in Sources */ = {isa = PBXBuildFile; fileRef = 87E295CF1E989B396489FA6C /* SiriShortcuts */; };
+		2985E0AC2E7A8EC0D52F7DA9 /* AIConfiguration in Sources */ = {isa = PBXBuildFile; fileRef = 588F33EB93E1D24712F52BB2 /* AIConfiguration */; };
+		27EDFC2915373669A33D0BD7 /* AIError in Sources */ = {isa = PBXBuildFile; fileRef = 37DC158265D15974B31F2623 /* AIError */; };
+		01AC8547BEA9C769BB996C66 /* AIProvider in Sources */ = {isa = PBXBuildFile; fileRef = 35732E0A74777E514CF0A5B0 /* AIProvider */; };
+		D229E0B6627B9107851F2A7F /* AIService in Sources */ = {isa = PBXBuildFile; fileRef = 244C9FEBB097490E77B2671C /* AIService */; };
+		AB5367D57D3A1507E2521A66 /* QwenProvider in Sources */ = {isa = PBXBuildFile; fileRef = DDBF7DE0ECE90FE826E775E6 /* QwenProvider */; };
+		B536306F72F9005F94EEDDA1 /* KeychainStore in Sources */ = {isa = PBXBuildFile; fileRef = 5154B64BA805C1DC7F2BCE5A /* KeychainStore */; };
+		F458A131447BC52C63195A56 /* SettingsStore in Sources */ = {isa = PBXBuildFile; fileRef = 693911E746A28CF91A021F0A /* SettingsStore */; };
+		D939BE8F34256C6FDD8E5EA7 /* ContentView in Sources */ = {isa = PBXBuildFile; fileRef = B53C56E9DA3670334D9ABDE0 /* ContentView */; };
+		0973F9C5AB8DEC60789D36B9 /* SettingsView in Sources */ = {isa = PBXBuildFile; fileRef = 26019BDBEC7DAFEF6BDF629E /* SettingsView */; };
+		5A51A7BE100D1BC44B237940 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5905E112C8A4CD59A425D487 /* Assets.xcassets */; };
+		4D75FFED6C3EBF38AECF1E85 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 20F63ADDB9292596631C3FB0 /* Localizable.strings */; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+		4EF1568AF2D2B5B89173233D /* SiriQwenBridgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SiriQwenBridgeApp.swift"; sourceTree = "<group>"; };
+		56FA2A6118FF2D2BC16C503C /* AskAIIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AskAIIntent.swift"; sourceTree = "<group>"; };
+		87E295CF1E989B396489FA6C /* SiriShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SiriShortcuts.swift"; sourceTree = "<group>"; };
+		588F33EB93E1D24712F52BB2 /* AIConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AIConfiguration.swift"; sourceTree = "<group>"; };
+		37DC158265D15974B31F2623 /* AIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AIError.swift"; sourceTree = "<group>"; };
+		35732E0A74777E514CF0A5B0 /* AIProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AIProvider.swift"; sourceTree = "<group>"; };
+		244C9FEBB097490E77B2671C /* AIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AIService.swift"; sourceTree = "<group>"; };
+		DDBF7DE0ECE90FE826E775E6 /* QwenProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QwenProvider.swift"; sourceTree = "<group>"; };
+		5154B64BA805C1DC7F2BCE5A /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeychainStore.swift"; sourceTree = "<group>"; };
+		693911E746A28CF91A021F0A /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsStore.swift"; sourceTree = "<group>"; };
+		B53C56E9DA3670334D9ABDE0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+		26019BDBEC7DAFEF6BDF629E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		D620D087190D7D2AE1FA5136 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		5905E112C8A4CD59A425D487 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		8CC06E35350A7220B5A18626 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		2A2BD0804C9C5F16D27CEFD7 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en"; path = "en.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		40FA7E036D880E1DC82BC6D3 /* Siri-Qwen-Bridge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Siri-Qwen-Bridge.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+		2982058AB2D15BC1615E41F9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+		AA99AC2FDD6692F27D201407 = {
+			isa = PBXGroup;
+			children = (
+				4A936BC5359E3F026D93B011 /* Group_AppSource */,
+				1BABC9FE70385367B81EC546 /* Group_Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4A936BC5359E3F026D93B011 = {
+			isa = PBXGroup;
+			children = (
+				200DF0D2B03A28A082772835 /* Group_App */,
+				3FC459E9B016EC0E92619B80 /* Group_Intents */,
+				51DB20EDDBE4DB7F0BE0CA6D /* Group_AI */,
+				8BAA9ED26F64CAEA84168990 /* Group_Services */,
+				575E908655668B293FC62796 /* Group_Views */,
+				35310B5F7B58757F6BE08114 /* Group_Resources */,
+			);
+			name = "SiriQwenBridge";
+			path = "SiriQwenBridge";
+			sourceTree = "<group>";
+		};
+		200DF0D2B03A28A082772835 = {
+			isa = PBXGroup;
+			children = (
+				4EF1568AF2D2B5B89173233D /* FR_SiriQwenBridgeApp */,
+				D620D087190D7D2AE1FA5136 /* FR_InfoPlist */,
+				5905E112C8A4CD59A425D487 /* FR_Assets */,
+			);
+			name = "App";
+			path = "App";
+			sourceTree = "<group>";
+		};
+		3FC459E9B016EC0E92619B80 = {
+			isa = PBXGroup;
+			children = (
+				56FA2A6118FF2D2BC16C503C /* FR_AskAIIntent */,
+				87E295CF1E989B396489FA6C /* FR_SiriShortcuts */,
+			);
+			name = "Intents";
+			path = "Intents";
+			sourceTree = "<group>";
+		};
+		51DB20EDDBE4DB7F0BE0CA6D = {
+			isa = PBXGroup;
+			children = (
+				588F33EB93E1D24712F52BB2 /* FR_AIConfiguration */,
+				37DC158265D15974B31F2623 /* FR_AIError */,
+				35732E0A74777E514CF0A5B0 /* FR_AIProvider */,
+				244C9FEBB097490E77B2671C /* FR_AIService */,
+				D12D128F973C6A752AB91CC0 /* Group_Providers */,
+			);
+			name = "AI";
+			path = "AI";
+			sourceTree = "<group>";
+		};
+		D12D128F973C6A752AB91CC0 = {
+			isa = PBXGroup;
+			children = (
+				DDBF7DE0ECE90FE826E775E6 /* FR_QwenProvider */,
+			);
+			name = "Providers";
+			path = "Providers";
+			sourceTree = "<group>";
+		};
+		8BAA9ED26F64CAEA84168990 = {
+			isa = PBXGroup;
+			children = (
+				5154B64BA805C1DC7F2BCE5A /* FR_KeychainStore */,
+				693911E746A28CF91A021F0A /* FR_SettingsStore */,
+			);
+			name = "Services";
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		575E908655668B293FC62796 = {
+			isa = PBXGroup;
+			children = (
+				B53C56E9DA3670334D9ABDE0 /* FR_ContentView */,
+				26019BDBEC7DAFEF6BDF629E /* FR_SettingsView */,
+			);
+			name = "Views";
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		35310B5F7B58757F6BE08114 = {
+			isa = PBXGroup;
+			children = (
+				20F63ADDB9292596631C3FB0 /* VG_Localizable */,
+			);
+			name = "Resources";
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		1BABC9FE70385367B81EC546 = {
+			isa = PBXGroup;
+			children = (
+				40FA7E036D880E1DC82BC6D3 /* FR_App */,
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		C41A31890959544C6523AF68 /* Siri-Qwen-Bridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 73EDA04021E7E5C173A33149 /* Build configuration list for PBXNativeTarget "Siri-Qwen-Bridge" */;
+			buildPhases = (
+				438A1A2EC679DB56F115E6D4 /* Sources */,
+				2982058AB2D15BC1615E41F9 /* Frameworks */,
+				E116C1C977A601B1A994DE65 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Siri-Qwen-Bridge";
+			productName = "Siri-Qwen-Bridge";
+			productReference = 40FA7E036D880E1DC82BC6D3 /* Siri-Qwen-Bridge.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		5CD759D4193846E4910FD9BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					C41A31890959544C6523AF68 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = F17671C36BFA71BCCBA5C444 /* Build configuration list for PBXProject "Siri-Qwen-Bridge" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = AA99AC2FDD6692F27D201407;
+			productRefGroup = 1BABC9FE70385367B81EC546 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C41A31890959544C6523AF68 /* Siri-Qwen-Bridge */,
+			);
+		};
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+		E116C1C977A601B1A994DE65 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A51A7BE100D1BC44B237940 /* Assets.xcassets in Resources */,
+				4D75FFED6C3EBF38AECF1E85 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		438A1A2EC679DB56F115E6D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D306E6782E7F097F84E414BB /* SiriQwenBridgeApp.swift in Sources */,
+				95C14281193E74D756A38DB0 /* AskAIIntent.swift in Sources */,
+				A5EC0ED686B2A5D9D3E24CF1 /* SiriShortcuts.swift in Sources */,
+				2985E0AC2E7A8EC0D52F7DA9 /* AIConfiguration.swift in Sources */,
+				27EDFC2915373669A33D0BD7 /* AIError.swift in Sources */,
+				01AC8547BEA9C769BB996C66 /* AIProvider.swift in Sources */,
+				D229E0B6627B9107851F2A7F /* AIService.swift in Sources */,
+				AB5367D57D3A1507E2521A66 /* QwenProvider.swift in Sources */,
+				B536306F72F9005F94EEDDA1 /* KeychainStore.swift in Sources */,
+				F458A131447BC52C63195A56 /* SettingsStore.swift in Sources */,
+				D939BE8F34256C6FDD8E5EA7 /* ContentView.swift in Sources */,
+				0973F9C5AB8DEC60789D36B9 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+/* Begin PBXVariantGroup section */
+		20F63ADDB9292596631C3FB0 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8CC06E35350A7220B5A18626 /* zh-Hans */,
+				2A2BD0804C9C5F16D27CEFD7 /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+/* Begin XCBuildConfiguration section */
+		E576AFEE033BB39097495419 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1 $(inherited)";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B8E3BC88892982E24F101264 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		67B5F45B2D85A4BC0095DEC0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SiriQwenBridge/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.siriqwenbridge.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		30CA6EC4BFDBB6ECCDCF6CF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SiriQwenBridge/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.siriqwenbridge.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		F17671C36BFA71BCCBA5C444 /* Build configuration list for PBXProject "Siri-Qwen-Bridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E576AFEE033BB39097495419 /* Debug */,
+				B8E3BC88892982E24F101264 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		73EDA04021E7E5C173A33149 /* Build configuration list for PBXNativeTarget "Siri-Qwen-Bridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				67B5F45B2D85A4BC0095DEC0 /* Debug */,
+				30CA6EC4BFDBB6ECCDCF6CF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5CD759D4193846E4910FD9BB /* Project object */;
+}

@@ -1,0 +1,10 @@
+name = "siri-qwen-bridge-proxy"
+main = "index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+DASHSCOPE_BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+
+# 敏感信息不要写入本文件，部署后在 Cloudflare 控制台配置 Secrets：
+#   wrangler secret put DASHSCOPE_API_KEY
+#   wrangler secret put PROXY_ACCESS_TOKEN
