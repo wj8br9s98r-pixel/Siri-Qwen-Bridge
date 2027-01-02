@@ -64,11 +64,11 @@ struct SettingsView: View {
         }
         .navigationTitle("连接设置")
         .tint(.primary)
-        .onChange(of: settings.mode) { _ in settings.persist() }
-        .onChange(of: settings.proxyEndpoint) { _ in settings.persist() }
-        .onChange(of: settings.proxyToken) { _ in settings.persist() }
-        .onChange(of: settings.temporaryKey) { _ in settings.persist() }
-        .onChange(of: settings.model) { _ in settings.persist() }
+        .onChange(of: settings.mode) { settings.persist() }
+        .onChange(of: settings.proxyEndpoint) { settings.persist() }
+        .onChange(of: settings.proxyToken) { settings.persist() }
+        .onChange(of: settings.temporaryKey) { settings.persist() }
+        .onChange(of: settings.model) { settings.persist() }
     }
 
     private func testConnection() {
