@@ -5,7 +5,7 @@ import Foundation
 /// openAppWhenRun = false：尽可能保持 Siri 原生语音交互，不强制打开第三方页面。
 struct AskAIIntent: AppIntent {
     static var title: LocalizedStringResource = "向千问提问"
-    static var description = IntentDescription("通过 Siri-Qwen-Bridge 向 AI 提出问题。")
+    static var description = IntentDescription("通过千问向 AI 提出问题。")
     static var openAppWhenRun = false
 
     @Parameter(
