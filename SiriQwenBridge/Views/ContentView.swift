@@ -8,7 +8,7 @@ struct ContentView: View {
     var body: some View {
         NavigationStack {
             VStack(alignment: .leading, spacing: 24) {
-                Text("Siri-Qwen-Bridge")
+                Text("千问")
                     .font(.largeTitle.bold())
 
                 SiriTipView(intent: AskAIIntent(), isVisible: $tipVisible)
@@ -39,7 +39,7 @@ struct ContentView: View {
 
                 Spacer()
 
-                Text("说「嘿 Siri，使用 Siri-Qwen-Bridge 提问」，然后说出你的问题。")
+                Text("说「嘿 Siri，使用千问提问」，然后说出你的问题。")
                     .font(.footnote)
                     .foregroundStyle(.secondary)
             }
