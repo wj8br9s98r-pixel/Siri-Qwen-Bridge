@@ -1,7 +1,7 @@
 /* English */
 
 "向千问提问" = "Ask Qwen";
-"通过 Siri-Qwen-Bridge 向 AI 提出问题。" = "Ask AI through Siri-Qwen-Bridge.";
+"通过千问向 AI 提出问题。" = "Ask AI through Qwen.";
 "问题" = "Question";
 "你想问什么？" = "What would you like to ask?";
 "请告诉我你想问的问题。" = "Please tell me your question.";
@@ -9,7 +9,7 @@
 
 "最近回答" = "Latest Answer";
 "还没有问答记录" = "No answers yet";
-"说「嘿 Siri，使用 Siri-Qwen-Bridge 提问」，然后说出你的问题。" = "Say \"Hey Siri, Ask Siri-Qwen-Bridge\", then speak your question.";
+"说「嘿 Siri，使用千问提问」，然后说出你的问题。" = "Say \"Hey Siri, ask Qwen\", then speak your question.";
 "设置" = "Settings";
 "连接设置" = "Connection";
 
